@@ -1,0 +1,5 @@
+body { font-family: Arial, sans-serif; margin: 0; }
+.app-shell { display: grid; grid-template-columns: 220px 1fr; min-height: 100vh; }
+nav { display: flex; flex-direction: column; gap: 0.5rem; padding: 1rem; background: #f7f7f7; }
+main { padding: 1rem; }
+pre { background: #fafafa; border: 1px solid #eee; padding: 0.75rem; overflow: auto; }
